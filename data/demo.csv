@@ -1,0 +1,14 @@
+tableau;circuit;designation;quantite;puissance_W;fp;k;phase;mobile
+TD-01;Q01;Dalles LED bureaux;16;36;0.95;1;L1;oui
+TD-01;Q02;Prises bureau nord;8;250;0.90;0.65;L1;oui
+TD-01;Q03;Climatiseur accueil;1;1850;0.92;1;L1;oui
+TD-01;Q04;Baie informatique;1;920;0.96;1;L2;non
+TD-01;Q05;Centrale incendie;1;180;0.94;1;L3;non
+TD-01;Q06;Éclairage hall;10;25;0.93;1;L3;oui
+TD-01;Q07;Ventilation triphasée;1;3000;0.87;1;3P;non
+TD-01;Q08;Prises réunion;6;250;0.9;0.6;L1;oui
+TD-01;Q09;Départ X41;1;600;0.95;1;L2;non
+TD-02;Q01;Éclairage parking;22;28;0.92;1;L1;oui
+TD-02;Q02;Prises atelier;6;300;0.9;0.8;L1;oui
+TD-02;Q03;Serveur vidéosurveillance;1;630;0.95;1;L2;non
+TD-02;Q04;Extracteur air;1;740;0.88;1;L3;oui

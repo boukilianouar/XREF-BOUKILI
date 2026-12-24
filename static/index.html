@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>VoltPlan • Études CFO/CFA</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <div>
+      <b class="logo"
+        ><svg width="34" height="34" viewBox="0 0 34 34">
+          <rect width="34" height="34" fill="#64e4ac" rx="9" />
+          <path
+            d="M6 10l8 16 6-13h-5l4-6h9l-10 19"
+            stroke="#102b39"
+            fill="none"
+            stroke-width="3"
+          /></svg
+        >VoltPlan</b
+      ><span class="brand">Bureau d’études · CFO / CFA</span
+      ><span class="grow"></span><small>● &nbsp; Moteur local</small
+      ><button id="open">Importer un CSV</button>
+    </div>
+  </header>
+  <main>
+    <div class="row">
+      <div class="grow">
+        <div class="eyebrow" id="source">ÉTUDE DE DÉMONSTRATION</div>
+        <h1 id="name">Bâtiment tertiaire · Rabat</h1>
+      </div>
+      <button id="edit">Modifier les entrées</button
+      ><button class="cta" id="download">↓ &nbsp; Rapport Excel</button>
+    </div>
+    <div role="alert" id="alert"></div>
+    <nav>
+      <button data-view="overview">Bilan de puissance</button
+      ><button data-view="review">Revue IA <span id="pending"></span></button
+      ><button data-view="learn">Atelier Academy</button
+      ><button data-view="method">Méthode</button>
+    </nav>
+    <div id="view" aria-live="polite"></div>
+    <footer>
+      Pré-étude sous hypothèses · Les phases proposées restent à vérifier par
+      l’ingénieur. Aucun ordre de câblage.
+    </footer>
+  </main>
+  <dialog id="inputs">
+    <form id="form">
+      <div class="row">
+        <h2 class="grow">Données de l’étude</h2>
+        <button type="button" id="close">Fermer</button>
+      </div>
+      <p>
+        Départs mono ou triphasés équilibrés. Une ligne par départ. Indique «
+        non » pour tous les circuits à maintenir sur leur phase. Les repères de
+        tableau sont sensibles à la casse.
+      </p>
+      <div class="row">
+        <label
+          >Fichier CSV UTF-8
+          <input id="file" type="file" accept=".csv" /></label
+        ><a href="/demo.csv" download>Modèle CSV</a
+        ><label
+          >Tension simple (V)
+          <input
+            type="number"
+            min="100"
+            max="500"
+            step="any"
+            id="voltage"
+            value="230"
+            required
+        /></label>
+      </div>
+      <label
+        >Contenu CSV modifiable<textarea
+          id="csv"
+          spellcheck="false"
+          required
+        ></textarea>
+      </label>
+      <p>
+        W absorbés par unité · fp = facteur de puissance · k = coefficient de
+        demande. Une nouvelle analyse réinitialise la revue. Exporte le rapport
+        avant de changer de dossier.
+      </p>
+      <p id="issues" role="alert"></p>
+      <button class="cta">Analyser et optimiser</button>
+    </form>
+  </dialog>
+  <dialog id="export">
+    <h2>Rapport d’étude</h2>
+    <p id="status"></p>
+    <label
+      ><input type="checkbox" id="approved" /> J’ai vérifié les familles, les
+      hypothèses et les mouvements proposés.</label
+    >
+    <p>La revue ne constitue pas une validation réglementaire.</p>
+    <div class="row">
+      <button id="cancel">Retour</button
+      ><button id="save" class="cta">Télécharger le classeur</button>
+    </div>
+  </dialog>
+  <script src="ui.js"></script>
+</html>
